@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Event Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎓 College Event Registration</h1>
+    <p>Pick an event, register, and see all registrations below.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Upcoming Events</h2>
+      <div id="events" class="events"></div>
+    </section>
+
+    <section class="card">
+      <h2>Register</h2>
+      <form id="regForm" novalidate>
+        <div class="grid">
+          <label>Full Name <input type="text" id="name" placeholder="Your name"></label>
+          <label>Email <input type="email" id="email" placeholder="you@example.com"></label>
+          <label>Register No. <input type="text" id="regNo" placeholder="e.g. 24BCA001"></label>
+          <label>Department
+            <select id="dept">
+              <option value="">Select</option>
+              <option>BCA</option><option>BSc CS</option><option>BBA</option>
+              <option>B.Com</option><option>Other</option>
+            </select>
+          </label>
+          <label>Year
+            <select id="year">
+              <option value="">Select</option>
+              <option>1st Year</option><option>2nd Year</option><option>3rd Year</option>
+            </select>
+          </label>
+          <label>Event <select id="eventId"></select></label>
+        </div>
+        <button type="submit">Register</button>
+        <p id="msg" class="msg"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Registration Details</h2>
+      <input type="text" id="search" placeholder="Search by name, email or event...">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Name</th><th>Email</th><th>Reg No</th><th>Dept</th><th>Year</th><th>Event</th><th>Action</th></tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <p id="empty" class="empty">No registrations yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

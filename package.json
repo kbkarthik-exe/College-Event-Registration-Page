@@ -1,0 +1,7 @@
+{
+  "name": "college-event-registration",
+  "version": "1.0.0",
+  "description": "College Event Registration Page - HTML, CSS, JavaScript, Node.js",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
